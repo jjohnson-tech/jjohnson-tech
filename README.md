@@ -1,21 +1,34 @@
-## Hi there 👋 I'm Javier Johnson
+## Hi, I'm Javier "Jay" Johnson 👋
 
- I'm a Technical Support Professional based in South Florida with active GSEC, GFACT and GCIH certifications, building real-world skills through homelabs covering Help Desk simulations, Windows Server, Active Directory, M365, Entra ID, Intune, and Linux. My goal is to transition into IT Support and Help Desk roles, with long term ambitions in Systems Administration and Cybersecurity.
+**Identity & Access Management** | South Florida · Open to remote
 
-## Certifications
+I work where identity meets IT support. Day to day I handle identity and access requests: AD account unlocks, password and MFA resets, Microsoft Authenticator re-registration, and security group changes. Outside of work I build IAM the way companies run it, in Microsoft Entra ID and Okta, and document every lab here.
+
+🎯 **Looking for:** IAM Analyst and Identity & Access roles (remote or South Florida)
+
+## 🔐 Featured IAM Projects
+
+| Project | What it shows |
+| --- | --- |
+| [IAM Labs: Entra ID + Okta](https://github.com/jjohnson-tech/IAM-labs-Entra-Okta) | Hybrid sync (AD → Entra Cloud Sync), RBAC, passkeys & SSPR, 7 Conditional Access policies, PIM, SAML/OIDC SSO, access reviews & access packages, Okta Universal Directory |
+| [Entra ID Provisioning Automation](https://github.com/jjohnson-tech/Entra-Id-Provisioning-Automation) | Joiner/leaver automation with PowerShell + Microsoft Graph, certificate-based app-only auth, audit logging |
+| [Active Directory Lab](https://github.com/jjohnson-tech/Active-Directory-Lab) | Domain controller, users/groups/OUs, Group Policy, PowerShell |
+| [Windows Sysadmin & Helpdesk Lab](https://github.com/jjohnson-tech/Windows-Sysadmin-Helpdesk-Lab) | Onboarding automation, ticket simulations, security log investigation |
+
+## 🛠️ Skills
+
+**Identity:** Microsoft Entra ID · Okta · Active Directory · Conditional Access · PIM · SSO (SAML/OIDC) · MFA & passkeys · RBAC · Access reviews · Joiner/Mover/Leaver  
+**Automation:** PowerShell · Microsoft Graph  
+**Platforms:** Microsoft 365 · Intune · Windows Server · Linux
+
+## 📜 Certifications
+
+**Microsoft SC-900** (Security, Compliance & Identity Fundamentals) · Studying for **SC-300** (Identity and Access Administrator)
 
 [![GIAC GSEC](https://images.credly.com/size/220x220/images/8e6bde54-8a33-4ec0-9d70-90fcde581bcf/image.png)](https://www.credly.com/earner/earned/share/afe6f897-c696-406c-bfe5-7c28c8451c3c)
 [![GIAC GFACT](https://images.credly.com/size/220x220/images/2d9b3293-9295-4ac3-a326-1bb7013225a4/image.png)](https://www.credly.com/earner/earned/share/a9bf88b6-3967-41ce-86f2-6116e9c9b5d1)
 [![GIAC GCIH](https://images.credly.com/size/220x220/images/c3e2745b-2f30-4e6b-9290-f7557a705181/image.png)](https://www.credly.com/earner/earned/share/47b660e4-2a71-41c0-8cfc-5a6175168f6a)
 
+## 🌐 Contact
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Javier Johnson) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:javierjohnson.tech@gmail.com)
-
-
-
-
-<!--
-
-
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javier-johnson-it/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:javierjohnson.tech@gmail.com)
