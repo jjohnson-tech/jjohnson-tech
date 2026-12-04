@@ -24,11 +24,9 @@ I work where identity meets IT support. Day to day I handle identity and access 
 ## 📜 Certifications
 
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/JavierJohnson-9967/D0360B638BBC90FF?sharingId=A6E1C1B30371CE6E"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)" width="150"></a>
-<a href="https://www.credly.com/earner/earned/share/47b660e4-2a71-41c0-8cfc-5a6175168f6a"><img src="https://images.credly.com/size/220x220/images/c3e2745b-2f30-4e6b-9290-f7557a705181/image.png" alt="GIAC GCIH" width="150"></a>
 <a href="https://www.credly.com/earner/earned/share/afe6f897-c696-406c-bfe5-7c28c8451c3c"><img src="https://images.credly.com/size/220x220/images/8e6bde54-8a33-4ec0-9d70-90fcde581bcf/image.png" alt="GIAC GSEC" width="150"></a>
-<a href="https://www.credly.com/earner/earned/share/a9bf88b6-3967-41ce-86f2-6116e9c9b5d1"><img src="https://images.credly.com/size/220x220/images/2d9b3293-9295-4ac3-a326-1bb7013225a4/image.png" alt="GIAC GFACT" width="150"></a>
 
-**Microsoft SC-900** (Security, Compliance & Identity Fundamentals) · **GIAC GCIH · GSEC · GFACT** · Studying for **SC-300** (Identity and Access Administrator)
+**Microsoft SC-900** (Security, Compliance & Identity Fundamentals) · **GIAC GSEC** · Studying for **SC-300** (Identity and Access Administrator)
 
 ## 🌐 Contact
 
